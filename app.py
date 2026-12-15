@@ -5,7 +5,6 @@ from src.constants import SESSION_PRODUCT_KEY
 from src.scrapper.scrape import ScrapeReviews
 
 import utils.transport
-import utils.session
 st.set_page_config(
     "myntra-review-scrapper"
 
